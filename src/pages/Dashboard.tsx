@@ -2,6 +2,7 @@ import { Balance } from "../components/Balance/Balance";
 import { Outlet } from "react-router";
 import { SideBar } from "../components/SideBar/SideBar";
 import { PiCoinsDuotone, PiPlusCircle, PiSubtractSquare } from "react-icons/pi";
+import { Table } from "../components/Table/Table";
 export function Dashboard() {
   return (
     <>
@@ -25,6 +26,9 @@ export function Dashboard() {
               NewIcon={PiSubtractSquare}
               balance={"3000"}
             />
+          </section>
+          <section className="flex justify-center overflow-x-auto w-206 rounded-lg">
+            <Table />
           </section>
           <Outlet />
         </main>

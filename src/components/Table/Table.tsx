@@ -1,18 +1,28 @@
 export function Table() {
   return (
-    <table className="table-auto">
-      <thead>
+    <table className="w-full">
+      <thead className="bg-blue-500 text-white">
         <tr>
-          <th>Entrada/saída</th>
-          <th>Categoria</th>
-          <th>Data</th>
+          <th className="border-b">Entrada/saída</th>
+          <th className="border-b">Categoria</th>
+          <th className="border-b">Data</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>+ 100</td>
-          <td>Alimentação</td>
-          <td>20/05/2026</td>
+          <td className="border-b">+ 100</td>
+          <td className="border-b">Alimentação</td>
+          <td className="border-b">20/05/2026</td>
+        </tr>
+        <tr>
+          <td className="border-b">+ 100</td>
+          <td className="border-b">Alimentação</td>
+          <td className="border-b">20/05/2026</td>
+        </tr>
+        <tr>
+          <td className="border-b">+ 100</td>
+          <td className="border-b">Alimentação</td>
+          <td className="border-b">20/05/2026</td>
         </tr>
       </tbody>
     </table>

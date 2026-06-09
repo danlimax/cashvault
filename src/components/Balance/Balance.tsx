@@ -10,7 +10,7 @@ type BalanceInfo = {
 
 export function Balance({ text, NewIcon, balance, showBalance }: BalanceInfo) {
   return (
-    <div className="border border-gray-200 rounded-sm flex flex-col p-5 gap-1.5 w-59.75 h-36.5">
+    <div className="border shadow-md border-gray-200 rounded-sm flex flex-col p-5 gap-1.5 w-59.75 h-36.5">
       <div className="flex items-center gap-2">
         <NewIcon />
         <span>{text}</span>
